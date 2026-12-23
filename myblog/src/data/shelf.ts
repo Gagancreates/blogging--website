@@ -43,9 +43,12 @@ export const reading: ShelfItem[] = [
   { title: 'Demian', by: 'Hermann Hesse', cover: 'reading/demian.jpg', current: true },
   { title: 'Symposium', by: 'Plato', cover: 'reading/symposium.jpg', current: true },
   { title: 'Napoleon: A Life', by: 'Andrew Roberts', cover: 'reading/napoleon.jpg', current: true },
+  { title: 'The Death of Ivan Ilyich', by: 'Leo Tolstoy', cover: 'reading/death-of-ivan-ilyich.jpg' },
+  { title: 'The Picture of Dorian Gray', by: 'Oscar Wilde', cover: 'reading/dorian-gray.jpg' },
 ];
 
 export const watching: ShelfItem[] = [
+  { title: 'Good Will Hunting', by: 'Gus Van Sant', cover: 'watching/good-will-hunting.jpg', year: 1997 },
   { title: 'Zindagi Na Milegi Dobara', by: 'Zoya Akhtar', cover: 'watching/znmd.jpg', year: 2011 },
   { title: 'Catch Me If You Can', by: 'Steven Spielberg', cover: 'watching/catch-me-if-you-can.jpg', year: 2002 },
   { title: 'Project X', by: 'Nima Nourizadeh', cover: 'watching/project-x.png', year: 2012 },
